@@ -5,3 +5,5 @@ Hacks/Hackers is a diverse community with groups spanning the globe.
 -Johannesburg,   
 -London, http://www.meetup.com/HacksHackersLondon/  
 -New York, http://www.meetup.com/hacks-hackers-nyc/  
+
+... add more ...
