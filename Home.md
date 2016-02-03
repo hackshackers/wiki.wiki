@@ -2,7 +2,9 @@ Welcome to the Hacks/Hackers wiki!
 
 **Hacks/Hackers Global Open Call Notes:**
 
-1.5.2015 - http://etherpad.io/p/Hacks_Hackers_Open_Global_Call_1-5-16
+2.2.2015 - [http://etherpad.io/p/Hacks-Hackers_Global_Open_Call_-_2-2-16](http://etherpad.io/p/Hacks-Hackers_Global_Open_Call_-_2-2-16)
+
+1.5.2015 - [http://etherpad.io/p/Hacks_Hackers_Open_Global_Call_1-5-16](http://etherpad.io/p/Hacks_Hackers_Open_Global_Call_1-5-16)
 
 12.1.2015 - [http://etherpad.io/p/Hacks-Hackers_Open_Global_Call_-_12-1-15](http://etherpad.io/p/Hacks-Hackers_Open_Global_Call_-_12-1-15)
 
